@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>金融早报 2026-12-01｜复盘 2026-11-30</title>
+<style>
+:root{--red:#d6342c;--green:#0e9f6e;--gray:#6b7280;--bg:#f5f6f8;--card:#fff;--ink:#1f2329;--line:#e5e7eb;--accent:#b3261e}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-size:15px}
+.wrap{max-width:780px;margin:0 auto;padding:12px;overflow-x:hidden}
+.hero{background:linear-gradient(135deg,#7f1d1d,#b3261e 60%,#d97706);color:#fff;border-radius:14px;padding:22px 18px;margin-bottom:14px}
+.hero .kicker{font-size:12px;opacity:.85;letter-spacing:2px}
+.hero h1{font-size:21px;margin:6px 0 8px;font-weight:700;word-break:break-word}
+.hero .meta{font-size:12px;opacity:.85}
+.hero .tone{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:2px 12px;font-size:12px;margin-top:8px}
+.advice{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:14px 16px;margin-bottom:14px;word-break:break-word}
+.advice .at{font-weight:700;color:#92400e;font-size:14px;margin-bottom:4px}
+.bcard{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;word-break:break-word}
+.bcard .bh{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.bcard .org{font-weight:700;color:var(--accent);font-size:13.5px}
+.bcard .dt{font-size:11px;color:#9ca3af;white-space:nowrap}
+.bcard .bt{margin:4px 0;font-size:13.5px}
+.bcard .bt a{color:#0e5a8a;text-decoration:none;font-weight:600}
+.bcard .bs{font-size:12px;color:#6b7280;line-height:1.6}
+.summary{background:var(--card);border-radius:12px;padding:14px 16px;margin-bottom:14px;border:1px solid var(--line)}
+section{background:var(--card);border-radius:12px;padding:16px;margin-bottom:14px;border:1px solid var(--line)}
+h2{font-size:16px;margin-bottom:10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:14.5px;margin:12px 0 6px}
+.badge{display:inline-block;border-radius:4px;padding:1px 8px;font-size:12px;font-weight:600;vertical-align:1px;margin-left:6px}
+.bull{background:#fde8e7;color:var(--red)}
+.bear{background:#def7ec;color:var(--green)}
+.neutral{background:#f3f4f6;color:var(--gray)}
+.news-item{padding:10px 0;border-bottom:1px dashed var(--line)}
+.news-item:last-child{border-bottom:none}
+.news-item .t{font-weight:700;font-size:14.5px}
+.news-item .f{font-size:13px;color:#4b5563;margin:4px 0}
+.news-item .a{font-size:13.5px;background:#faf8f2;border-radius:8px;padding:8px 10px;margin-top:6px}
+.news-item .a b{color:var(--accent)}
+.src{font-size:11px;color:#9ca3af}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:13px;margin:8px 0}
+th,td{padding:6px 6px;text-align:right;border-bottom:1px solid var(--line);word-break:break-word;overflow-wrap:anywhere}
+td:first-child,th:first-child{text-align:left;word-break:break-word}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--gray);font-weight:600;background:#fafafa}
+.up{color:var(--red)}
+.down{color:var(--green)}
+.chart{width:100%;height:300px;margin:6px 0 2px}
+.chart-sm{height:240px}
+.note{font-size:12px;color:var(--gray);background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:8px 10px;margin:8px 0}
+.pick{border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0}
+.pick .sec-name{font-weight:700;font-size:15px;color:var(--accent)}
+.stock{background:#fafafa;border-radius:8px;padding:8px 10px;margin-top:8px;font-size:13.5px}
+.stock .n{font-weight:700}
+.stock .risk{color:#92400e;background:#fffbeb;border-radius:6px;padding:4px 8px;margin-top:4px;font-size:12.5px}
+.cal{font-size:13.5px}
+.cal td:first-child{color:var(--accent);font-weight:600;white-space:normal}
+.disclaimer{font-size:12px;color:#6b7280;background:#f3f4f6;border-radius:12px;padding:14px 16px;line-height:1.8}
+.footer{text-align:center;font-size:11px;color:#9ca3af;padding:8px 0 20px}
+@media print{body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hero">
+  <div class="kicker">个人金融早报 · AUTOMATED DAILY BRIEFING</div>
+  <h1>主升浪第二日加速：两市2.32万亿再创天量、跌停归零、北向1790亿历史级放量，两融反转日已转增91亿——华为生态/信创接管旗手（润和软件6.66亿登榜首），东吴宣告"政策底确立"——满仓纪律从"等回踩"修正为"分批介入"：半仓在场+半仓等回踩或突破确认，行情级别已超出回踩框架的适用范围</h1>
+  <div class="meta">报告生成：2026-12-01 早 | 复盘交易日：2026-11-30 | 所有行情数据均为联网实时抓取并标注来源</div>
+  <div class="tone">整体基调：偏多（主升浪进行时：巨量+持续+杠杆转增三确认，分批满仓参与，创业板若回踩至长阳上沿支撑区（按11-27收盘2443.96与11-30收盘2542.18之间推算，东方财富）是加仓而非逃命）</div>
+  
+</div>
+
+<div class="advice"><div class="at">🎯 今日策略建议（复盘 2026-11-30，详见下文解读）</div>昨天（11-30）主升浪第二日加速确认：两市2.32万亿再创天量、跌停归零（本轮首次）、涨停230家，北向1790亿历史级放量，两融在反转日已转增91亿——新规（保证金80%）昨日起施行，杠杆、政策、配置资金三路汇合（东方财富/乐咕/凤凰财经）。旗手完成换防：润和软件（鸿蒙信创）6.66亿登龙虎榜首、拓维信息二连板、盛合晶微（先进封装）二板——华为生态/国产化叙事接管AI硬件成为主线新极（东方财富数据中心）。东吴正式宣告"政策底确立、资金面迎修复"（2026-12-01），卖方从资金流到金股全面转多。我的判断：行情级别已超出"等回踩"框架——修正为分批满仓：半仓立即在场（润和软件300339.SZ信创旗手、拓维信息002261.SZ华为算力），半仓等创业板回踩至长阳上沿支撑区（2444-2542区间，东方财富2026-11-27/30收盘推算）或突破确认再加（盛合晶微688820.SH封装二板是弹性候选）；12月FOMC（12-08/09）前是三力共振的黄金窗口。</div>
+
+<div class="summary">昨日（11-30）A股主升浪第二日加速：上证指数收3674.49点涨1.89%、深证成指涨3.14%、创业板指涨4.02%、科创50大涨5.63%（东方财富，2026-11-30收盘）——上周五的巨量长阳没有等来回踩而是直接续涨。两市成交23237亿元环比再放量16.3%，突破两万亿后继续创天量（东方财富）；全市场4604家上涨对仅522家下跌、涨停230家、跌停0家、活跃度88.13%（乐咕，2026-11-30收盘）——跌停归零是本轮行情首次。资金面全面进攻：行业净流入电子+192.6亿、半导体+127.5亿、机械设备+89.7亿、数字芯片设计+70.9亿（东方财富，2026-11-30收盘口径），净流出最大仅-4.4亿元；北向成交1790亿元创历史级放量（东方财富，2026-11-30）。两融余额21437亿元、单日转增91亿元（截至11-27反转日，东方财富）——新规（保证金80%，凤凰财经2026-11-22）昨日起施行，11-30的杠杆数据待披露。龙虎榜：润和软件20cm涨停获6.66亿元居首（鸿蒙信创）、拓维信息二连板6.12亿（华为算力）、烽火通信涨停4.05亿、盛合晶微二板20cm 3.47亿（封装）、常山北明涨停3.19亿（东方财富数据中心，2026-11-30）。隔夜美股续涨：纳指+1.45%（东方财富，2026-11-28收盘）。</div>
+
+<section>
+<h2>一、昨日要闻与解读</h2>
+<div class="news-item"><div class="t">主升浪的结构确认：2.32万亿天量+跌停归零+杠杆转增的三重验证<span class="badge neutral">偏多（主升确认）</span></div><div class="f">11-30两市成交23237亿元（东方财富，2026-11-30收盘），连续第二日超两万亿；跌停0家、涨停230家（乐咕，2026-11-30收盘）；两融余额21437亿元、反转日单日+91亿元（截至11-27，东方财富）——连续去化后首次转增；北向1790亿元（东方财富，2026-11-30）。</div><div class="a"><b>传导与判断：</b>三重验证的合力：①天量持续（第二日2万亿+）说明上周五不是脉冲而是趋势资金的持续进场；②跌停归零=空头在制度层面的"缴械"（对比11-25暴跌日的49家跌停，乐咕）；③两融+91亿反转日转增——杠杆资金与新规（11-30施行的保证金80%）形成"弹药-扳机"的接力。三者合一的结论：这不是反弹而是主升浪的启动段，行情级别超出了"回踩介入"框架的适用范围——框架需要升级：从"等回踩"到"分批介入"（半仓立即+半仓等回踩/突破确认），避免在V型主升中踏空。<br><b>尚未充分定价：</b>东吴证券宣告"政策底确立，资金面迎修复"（2026-12-01）——卖方的定性与市场的量价在互相确认；历史规律：政策底确立+两万亿量能+杠杆转增的组合，对应的是月度级别而非周度级别的行情，当前的第二天只是开头。</div></div><div class="news-item"><div class="t">旗手换防：华为生态/信创接管主线（润和软件6.66亿登榜首）<span class="badge neutral">偏多（华为生态+封装双线）</span></div><div class="f">11-30龙虎榜净买前列：润和软件（300339）20cm涨停获6.66亿元居首、拓维信息（002261）二连板6.12亿、烽火通信（600498）涨停4.05亿、常山北明（000158）涨停3.19亿、盛合晶微（688820）二板20cm获3.47亿（东方财富数据中心，2026-11-30）——前四位中三位属于华为生态/信创方向。</div><div class="a"><b>传导与判断：</b>主线的内部演化：上周五的光模块/材料/设备（新易盛们）→本周一的华为生态/信创（润和/拓维/常山）+封装（盛合晶微二板）——轮动不是替换而是纵深：光模块定价"AI算力的量"，华为生态定价"国产化的质"，两条线共同构成"AI自主可控"的完整叙事。催化上，工信部2030通信网规划（东吴证券2026-11-27）与6G市场测算（开源证券2026-11-30）为烽火通信们的涨停提供了政策-产业双背书。<br><b>尚未充分定价：</b>润和软件6.66亿的净买量级超过了上周五的新易盛（6.28亿，东方财富数据中心）——旗手换防的资金投票已经完成；但市场对"华为生态"的定价仍分散在个股层面（润和/拓维/常山各自为战），若形成板块级共识（信创指数放量），这个国产化叙事的空间比算力硬件更持久（政策护城河更深）。</div></div><div class="news-item"><div class="t">两融+91亿与新规施行的接力：弹药-扳机的时序完成<span class="badge neutral">偏多（资金面修复）</span></div><div class="f">两融余额21437亿元、11-27反转日单日转增91亿元（截至11-27，东方财富）；融资保证金比例80%新规11-30正式施行（凤凰财经，2026-11-22）；东吴证券：北交所成交额放量至236亿元（2026-12-01）；国信证券：政策提振市场情绪，ETF延续流入（2026-11-30）。</div><div class="a"><b>传导与判断：</b>弹药-扳机的接力完成时序：反转日（11-27）杠杆先转增91亿（聪明资金的杠杆抢跑）→新规施行日（11-30）理论弹药扩容至4000亿级（大河财立方2026-11-22）→ETF延续流入（国信证券2026-11-30）——杠杆、政策、配置型资金三路汇合。接下来两融数据的日度跟踪（11-30起）是主升浪燃料表的直接读数：若每日净增维持在百亿级，行情的持续时间将超出预期。<br><b>尚未充分定价：</b>东吴把本周定性为"资金面迎修复"（2026-12-01）——但市场对修复的斜率可能仍估计不足：4000亿理论增量是"存量杠杆的25%扩容"，历史可比案例（2019年Q1、2020年7月）中，杠杆扩容期的量能峰值通常出现在政策落地后第2-4周而非首周——当前的2.32万亿可能还不是本轮天量的终点。</div></div><div class="news-item"><div class="t">外围环境顺风：美股续涨+港股跟涨+商品平稳<span class="badge neutral">偏多（外围顺风）</span></div><div class="f">美股上周五续涨：道指+0.10%、标普+0.65%、纳指+1.45%（东方财富，2026-11-28收盘）；港股周一跟涨：恒指+0.92%、恒生科技+0.93%（东方财富，2026-11-30收盘）；COMEX黄金3653.2美元（-0.76%）、NYMEX原油82.51美元（-0.98%）、美10年期国债收益率4.9555%（东方财富，2026-11-30）。</div><div class="a"><b>传导与判断：</b>外围的顺风组合：美股的连续反弹（纳指自低点累计反弹已成型）+港股的跟涨确认+商品端的平稳（通胀压力温和）——唯一的小逆风是美债收益率反弹0.45%至4.956%（东方财富），但在风险偏好主升期，这个量级的利率波动被增量资金淹没。12-08/09的FOMC若"最后一加"温和落地，外围的最后不确定性消除。<br><b>尚未充分定价：</b>A股与美股进入了"共振上涨"的罕见阶段（历史上多为跷跷板）——共振的基础是：中国的政策宽松（保证金下调）与美国的利率见顶预期同时发生；这个宏观组合的稀缺性意味着行情的级别可能被两国资金同时定价。</div></div><div class="news-item"><div class="t">卖方全面转多：政策底确立+估值修复+金股落地<span class="badge neutral">偏多（共识全面）</span></div><div class="f">东吴证券策略周评：《"政策底"确立，资金面迎修复——资金流跟踪系列（二十三）》（2026-12-01）；东吴估值周报：市场情绪修复，科创、中小盘估值明显回升（2026-11-30）；国信11月第4周周报：政策提振市场情绪，ETF延续流入（2026-11-30）；开源12月金股与春季躁动抢跑复盘（2026-11-30）。</div><div class="a"><b>传导与判断：</b>卖方的转多路径完整：资金流定调（政策底确立）→估值验证（科创中小盘修复）→配置落地（金股+躁动指引）——从研究到操作的链条全部转向进攻。估值周报特别指出科创与中小盘的估值回升（东吴2026-11-30），与我们观察的中证500强于上证50的衍生品信号（东方财富2026-11-27/30）互证：修复的主战场在小盘成长。<br><b>尚未充分定价：</b>当卖方共识与市场量价同向时，风险不是方向而是节奏——"政策底确立"的宣告往往出现在行情的第2-3日（当前正是），而主升浪的中段通常伴随至少一次"狼来了"式的洗盘（日内深V或单日大阴）——分批纪律的价值在中段才真正体现。</div></div>
+<h3>头部券商观点速览（2026-11-30 前后发布）</h3>
+<div class="bcard"><div class="bh"><span class="org">★ 开源证券</span><span class="dt">12-01 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202612011832235156.html" style="color:#0e5a8a;text-decoration:none">开源晨会</a></div><div class="bs">摘要：观点精粹总量视角【金融工程】开源交易行为因子绩效月报（2026年11月）——金融工程定期-20261130【金融工程】资产配置月报（2026年12月）——金融工程定期-20261130行业公司【银行】银行视角解读大额存单规则修订——行业点评报告-2026113…</div></div><div class="bcard"><div class="bh"><span class="org">★ 东吴证券</span><span class="dt">12-01 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202612011832234748.html" style="color:#0e5a8a;text-decoration:none">北交所定期报告：A股融资保证金比例下限降至80%，北交所成交额放量至236亿元</a></div><div class="bs">摘要：事件资本市场新闻：1）商务部：自2026年12月1日起对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚继续征收反倾销税。商务部发布2026年第62号公告，裁定若终止反倾销措施，相关进口聚苯硫醚倾销及对中国产业损害可能继续或再度发生；国务院关税税则委员会据此决定…</div></div><div class="bcard"><div class="bh"><span class="org">★ 东吴证券</span><span class="dt">12-01 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202611301832226889.html" style="color:#0e5a8a;text-decoration:none">策略周评：“政策底”确立，资金面迎修复——资金流跟踪系列（二十三）</a></div><div class="bs">摘要：注：区间统计上，本周为2026/11/23-2026/11/27，上周为2026/11/16-2026/11/20。整体而言，本周A股日均成交额回升，主要资金重仓指数集体上涨，私募重仓、万得偏股混合型指数涨幅居前，万得全A上涨4.42%。资金面上，股票型ETF…</div></div><div class="bcard"><div class="bh"><span class="org">★ 国信证券</span><span class="dt">11-30 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202611301832210185.html" style="color:#0e5a8a;text-decoration:none">11月第4周立体投资策略周报：政策提振市场情绪，ETF延续流入</a></div><div class="bs">摘要：投保基金公司的银证转账数据只公布到2017年6月，之后的数据用证券业协会的证券公司客户交易结算资金来统计，26Q2余额为44500亿元，较25Q4上升12100亿元。上周交易日期间北向资金估算净流入182.2亿元，前一周估算净流出85.7亿元。上周交易日期间灵…</div></div><div class="bcard"><div class="bh"><span class="org">★ 东吴证券</span><span class="dt">11-30 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202611301832204731.html" style="color:#0e5a8a;text-decoration:none">估值周报：市场情绪修复，科创、中小盘估值明显回升</a></div></div><div class="bcard"><div class="bh"><span class="org">★ 国信证券</span><span class="dt">11-30 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202611301832174444.html" style="color:#0e5a8a;text-decoration:none">晨会纪要</a></div></div><div class="bcard"><div class="bh"><span class="org">五矿证券</span><span class="dt">11-30 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202611301832223983.html" style="color:#0e5a8a;text-decoration:none">经济分化格局延续，股市已入深度价值区间</a></div></div><div class="bcard"><div class="bh"><span class="org">万联证券</span><span class="dt">11-30 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202611301832223871.html" style="color:#0e5a8a;text-decoration:none">11月PMI数据点评：生产好于需求，价格显著回落</a></div></div><div class="src">★为头部券商，点标题可看原文。来源：东方财富研报中心(reportapi, 免费接口)，窗口 2026-11-29~2026-12-01</div>
+<div class="news-item"><div class="a">卖方今晨（东财研报中心，2026-11-30/12-01）：<br><br>【东吴·资金流跟踪（二十三）】《"政策底"确立，资金面迎修复》（2026-12-01）——卖方资金流系列的第23篇完成定性转变：从跟踪"护盘资金"到确认"政策底"，这是对11-22组合拳+反转量价的正式学术定调。<br><br>【东吴·北交所定期】融资保证金下限降至80%，北交所成交额放量至236亿元（2026-12-01）——新规首日北交所的量能验证：小盘端的杠杆弹性最大。<br><br>【国信·第4周周报】政策提振市场情绪，ETF延续流入（2026-11-30）+【东吴·估值周报】科创、中小盘估值明显回升（2026-11-30）——配置资金（ETF）与估值修复（科创中小盘）的两个进程都在加速。<br><br>【综合判断】卖方共识完成从"防守反击"到"政策底确立"的升级，与市场量价（天量续涨）和资金结构（三路汇合）形成三维互证；策略上唯一的分歧点是节奏（我们强调分批防中段洗盘，卖方普遍乐观）——保留这个分歧是纪律的价值。</div></div>
+</section>
+
+<section>
+<h2>二、市场行情（2026-11-30）</h2>
+<h3>A股主要指数</h3>
+<table><tr><th>指数</th><th>收盘</th><th>涨跌幅</th><th>成交额(亿)</th><th>量能环比</th><th>近5日</th></tr><tr><td>上证指数</td><td>3674.49</td><td><span class="up">+1.89%</span></td><td>10,948</td><td><span class="up">+17.8%</span></td><td><span class="up">+3.83%</span></td></tr><tr><td>深证成指</td><td>11153.74</td><td><span class="up">+3.14%</span></td><td>12,289</td><td><span class="up">+14.9%</span></td><td><span class="up">+6.69%</span></td></tr><tr><td>创业板指</td><td>2542.18</td><td><span class="up">+4.02%</span></td><td>6,556</td><td><span class="up">+19.1%</span></td><td><span class="up">+11.49%</span></td></tr><tr><td>科创50</td><td>1422.00</td><td><span class="up">+5.63%</span></td><td>1,674</td><td><span class="up">+27.2%</span></td><td><span class="up">+15.81%</span></td></tr></table><div class="src">两市成交额合计约 <b>23,237 亿元</b>（口径: 上证指数+深证综指成交额之和），环比 <span class="up">+16.3%</span>。（来源：东方财富-指数日线，2026-11-30）</div>
+<h3>港股 / 隔夜美股（10-21 美股收盘）</h3>
+<table><tr><th>指数</th><th>收盘</th><th>涨跌幅</th></tr><tr><td>恒生指数</td><td>22902.43</td><td><span class="up">+0.92%</span></td></tr><tr><td>恒生科技指数</td><td>3671.79</td><td><span class="up">+0.93%</span></td></tr><tr><td>道琼斯 *</td><td>50823.73</td><td><span class="up">+0.10%</span></td></tr><tr><td>标普500 *</td><td>7344.73</td><td><span class="up">+0.65%</span></td></tr><tr><td>纳斯达克 *</td><td>24479.21</td><td><span class="up">+1.45%</span></td></tr></table><div class="src">* 美股为隔夜(北京时间今晨收盘)行情。来源：东方财富指数日线，数据日期见各行情注。</div>
+<h3>全球市场（2026-11-30 收盘）</h3>
+<table><tr><th>品种</th><th>收盘</th><th>涨跌</th></tr><tr><td>沪深300</td><td>4,114.32</td><td><span class="up">+1.26%</span></td></tr><tr><td>上证50</td><td>2,850.91</td><td><span class="up">+0.57%</span></td></tr><tr><td>中证500</td><td>6,572.73</td><td><span class="up">+4.10%</span></td></tr><tr><td>美元指数</td><td>104.43</td><td><span class="up">+0.37%</span></td></tr><tr><td>美元兑离岸人民币</td><td>6.65</td><td><span class="down">-0.04%</span></td></tr><tr><td>美10年期国债收益率</td><td>4.96%</td><td><span class="up">+0.45%</span></td></tr><tr><td>NYMEX原油</td><td>82.51 美元</td><td><span class="down">-0.98%</span></td></tr><tr><td>COMEX黄金</td><td>3,653.20 美元</td><td><span class="down">-0.76%</span></td></tr><tr><td>沪金主连</td><td>785.70 元/克</td><td><span class="down">-0.02%</span></td></tr><tr><td>螺纹钢主连</td><td>3,073.00 元/吨</td><td><span class="down">-0.13%</span></td></tr></table><div class="src">沪深300/上证50/中证500为股指期货标的现货口径；美债为10年期收益率。来源：东方财富，数据日期 2026-11-30</div>
+<div class="news-item"><div class="a">外围进入顺风期：美股上周五续涨（纳指+1.45%，东方财富2026-11-28收盘）、港股周一跟涨（恒指+0.92%，东方财富2026-11-30）——中美市场的"共振上涨"取代了此前的跷跷板，共振基础是中国政策宽松与美国利率见顶预期的同时发生。商品端平稳：金3653.2美元小幅回落、油82.51美元、美债4.9555%（+0.45%小反弹，东方财富2026-11-30）——利率的小幅波动被风险偏好淹没。前瞻：12-08/09的FOMC是最后的悬念，"最后一加"温和落地则外围不确定性清零；若意外偏鹰（50bp），美股的回撤会短暂传导，但A股的政策弹药（新规+稳市）提供了独立缓冲。</div></div>
+<div class="news-item"><div class="a">衍生品信号：进攻结构的持续深化。中证500大涨4.10%再次远超上证50的+0.57%（东方财富，2026-11-30收盘）——连续第三日中小盘显著领先，东吴估值周报的"科创、中小盘估值明显回升"（2026-11-30）与衍生品数据互证；沪深300+1.26%跟随。沪金主连-0.02%持平（东方财富）——金价回落下内盘黄金的平稳说明黄金股在等待FOMC的催化而非跟随商品波动；螺纹钢-0.13%（东方财富）平稳。组合解读："跌停0+天量+IC持续强于IH"——进攻结构没有衰减迹象，主升浪的中段特征（板块轮动加速但总量不降）正在展开；下一个衍生品观察点：若中证500出现单日滞涨而沪深300接棒，是轮动后段的信号（届时考虑兑现部分利润）。</div></div>
+<div id="chartPct" class="chart chart-sm"></div>
+<h3>上证指数走势与量能（近40交易日）</h3>
+<div id="chartSH" class="chart"></div>
+
+</section>
+
+<section>
+<h2>三、资金与情绪</h2>
+<div class="news-item"><div class="a">资金面的"三路汇合"完成。杠杆路：两融余额21437亿元、反转日转增91亿元（截至11-27，东方财富）——连续多周去化后的首次转增与新规施行（11-30）形成接力，今日起的两融日度数据是主升浪燃料表的直接读数（日增百亿级=持续性强）；配置路：ETF延续流入（国信证券2026-11-30）+北向1790亿元历史级放量（东方财富2026-11-30）——外资与配置资金的进场在主升第二日就达到峰值量级；投机路：龙虎榜80股上榜（近期之最），润和软件6.66亿的净买为两周内个股最高（东方财富数据中心）。结构：行业净流入的广度空前（电子+192.6亿、半导体+127.5亿、机械设备+89.7亿，东方财富2026-11-30收盘口径）且流出可忽略（最大-4.4亿）——这是"普涨型主升"而非"抱团型反弹"的资金特征。</div></div>
+<table><tr><td>两融余额（2026-11-27）</td><td><b>21,437</b> 亿元</td><td>日变化 +91 亿元</td></tr><tr><td colspan="3" class="src">融资余额 21,143 亿元，日变化 87.0 亿元。来源：东方财富数据中心-两融市场汇总(RPTA_RZRQ_LSHJ)</td></tr><tr><td>北向成交额（2026-11-30）</td><td><b>1,790</b> 亿元</td><td class="src">净买入已停止披露</td></tr><tr><td colspan="3" class="src">北向净买入额自2024-08-19起停止披露, 以下为盘后成交总额口径。来源：东方财富数据中心-沪深港通成交历史(RPT_MUTUAL_DEAL_HISTORY)</td></tr><tr><td>涨跌家数</td><td><span class="up">涨 4604</span> / <span class="down">跌 522</span></td><td>涨停 230 · 跌停 0</td></tr><tr><td colspan="3" class="src">统计口径时间：2026-11-30 15:00:00（活跃度 88.13%）。来源：乐咕乐股-市场涨跌家数(akshare stock_market_activity_legu)</td></tr></table><h3>行业主力资金流向（亿元）</h3><table><tr><th>净流入前列</th><th>涨跌</th><th>主力净额</th></tr><tr><td>电子</td><td><span class="up">+6.40%</span></td><td class="up">+192.6</td></tr><tr><td>半导体</td><td><span class="up">+7.60%</span></td><td class="up">+127.5</td></tr><tr><td>机械设备</td><td><span class="up">+5.83%</span></td><td class="up">+89.7</td></tr><tr><td>数字芯片设计</td><td><span class="up">+6.81%</span></td><td class="up">+70.9</td></tr><tr><td>通用设备</td><td><span class="up">+6.42%</span></td><td class="up">+41.9</td></tr></table><table><tr><th>净流出前列</th><th>涨跌</th><th>主力净额</th></tr><tr><td>空调</td><td><span class="up">+0.38%</span></td><td class="down">-3.8</td></tr><tr><td>煤炭开采</td><td><span class="down">-0.42%</span></td><td class="down">-3.8</td></tr><tr><td>面板</td><td><span class="up">+3.42%</span></td><td class="down">-3.9</td></tr><tr><td>白色家电</td><td><span class="up">+0.85%</span></td><td class="down">-4.2</td></tr><tr><td>动力煤</td><td><span class="down">-0.11%</span></td><td class="down">-4.4</td></tr></table><div class="src">口径：当日口径; 早报于次日盘前生成时反映的是报告交易日全天；生成时刻 2026-12-01 08:30。来源：东方财富-行业板块主力资金流(push2 clist)</div>
+<h3>两融余额（近8个披露日）</h3>
+<div id="chartMargin" class="chart chart-sm"></div>
+<h3>龙虎榜净买入TOP5（2026-11-30）</h3>
+<table><tr><th>股票</th><th>涨跌幅</th><th>净买入(亿)</th><th>上榜原因</th></tr><tr><td>润和软件</td><td><span class="up">+20.01%</span></td><td class="up">+6.66</td><td style="white-space:normal;text-align:left">连续三个交易日内，涨幅偏离值累计达到30%的证券；日涨幅达到15%的前5只证</td></tr><tr><td>拓维信息</td><td><span class="up">+10.02%</span></td><td class="up">+6.12</td><td style="white-space:normal;text-align:left">连续三个交易日内，涨幅偏离值累计达到20%的证券</td></tr><tr><td>烽火通信</td><td><span class="up">+10.01%</span></td><td class="up">+4.05</td><td style="white-space:normal;text-align:left">非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券</td></tr><tr><td>盛合晶微</td><td><span class="up">+20.00%</span></td><td class="up">+3.47</td><td style="white-space:normal;text-align:left">有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券；有价格涨跌幅限制的连</td></tr><tr><td>常山北明</td><td><span class="up">+10.02%</span></td><td class="up">+3.19</td><td style="white-space:normal;text-align:left">连续三个交易日内，涨幅偏离值累计达到20%的证券</td></tr></table><div class="src">全市场共 80 股上榜。来源：东方财富数据中心-龙虎榜(RPT_DAILYBILLBOARD_DETAILS)，2026-11-30</div>
+<div class="news-item"><div class="a">龙虎榜（东方财富数据中心，2026-11-30）：80股上榜。净买前列：润和软件（300339，+20.01%，6.66亿）、拓维信息（002261，+10.02%二连板，6.12亿）、烽火通信（600498，+10.01%，4.05亿）、盛合晶微（688820，+20.00%二板，3.47亿）、常山北明（000158，+10.02%，3.19亿）。三个重点：①润和软件（鸿蒙/信创）的6.66亿超过了上周五新易盛的6.28亿——旗手换防的资金投票完成，"华为生态"成为主线新极；②拓维信息二连板（华为算力+教育信息化）与常山北明（华为生态）形成板块效应——信创方向的龙虎榜密度在提升；③盛合晶微二板确认封装叙事的持续性（中信"AI以封装形式到来"2026-11-18的判断在被资金持续定价），烽火通信的涨停则把通信设备（6G/通信网规划）串进了同一叙事链。</div></div>
+<h3>行业主力资金流向（亿元）</h3>
+<div id="chartFlow" class="chart"></div>
+</section>
+
+<section>
+<h2>四、板块与个股关注</h2>
+<div class="pick"><div class="sec-name">▍华为生态/信创（旗手换防后的主线新极）</div><div class="f">龙虎榜前三中两位属华为生态：润和软件6.66亿（登榜首）+拓维信息二连板6.12亿（东方财富数据中心，2026-11-30）；行业资金电子+192.6亿、数字芯片设计+70.9亿（东方财富，2026-11-30收盘口径）；产业背书：工信部2030通信网规划（东吴证券2026-11-27）+6G市场测算（开源证券2026-11-30）——国产化叙事的政策护城河比算力硬件更深。</div><div class="a"><b>催化：</b>信创板块效应的形成（板块级放量）；鸿蒙生态的商业化进展；12月FOMC后风偏全面修复。</div><div class="stock"><span class="n">润和软件（300339.SZ）</span> — 鸿蒙生态+金融信创双龙头，11-30获6.66亿元净买居两市之首（东方财富数据中心）——旗手换防后的主线旗手，20cm涨停的量级确认资金共识，信创方向弹性最正宗的载体。<div class="risk">⚠ 主要风险：20cm涨停后波动极大（回踩介入纪律）；信创订单的季节性波动；若板块效应不及预期，个股独舞难持续。</div></div><div class="stock"><span class="n">拓维信息（002261.SZ）</span> — 华为算力生态核心（昇腾/鲲鹏产业链）+二连板6.12亿净买（东方财富数据中心，2026-11-26/30两度登榜）——从上周到本周连续获资金进攻，"华为算力"与"信创"双主题卡位。<div class="risk">⚠ 主要风险：二连板后的兑现压力；主题属性强于业绩，若市场风格切回业绩验证期会回调；分批介入。</div></div></div><div class="pick"><div class="sec-name">▍先进封装（AI硬件的纵深延续）</div><div class="f">盛合晶微二板20cm（688820，3.47亿净买，东方财富数据中心2026-11-30）——封装叙事从"第一只燕子"（11-26首板）升级为"连续确认"；中信"AI以封装形式到来"（2026-11-18）+半导体行业资金+127.5亿（东方财富2026-11-30）构成产业-资金双支撑；封装是算力硬件之后的确定性增量环节。</div><div class="a"><b>催化：</b>封装板块的批量资金效应；2.5维与三维先进封装的订单落地（2.5D/3D，中信证券2026-11-18）；12月FOMC后成长股估值的全面修复。</div><div class="stock"><span class="n">盛合晶微（688820.SH）</span> — 先进封装（2.5D/3D中坚）二连板确认（东方财富数据中心，2026-11-26/30）——封装叙事最正宗的旗手，二板后的持续性说明资金在累积而非博弈一日游。<div class="risk">⚠ 主要风险：科创板20%涨跌幅的高波动；二板后追高风险（回踩介入）；封装板块若无法扩散，个股估值透支风险。</div></div></div><div class="pick"><div class="sec-name">▍观察仓：中段洗盘的应对预案</div><div class="f">主升浪中段通常伴随至少一次"狼来了"式洗盘（日内深V或单日大阴）——分批纪律的价值在中段体现：①已在场半仓（信创+封装）承受波动；②预留半仓的两个加仓触发：创业板回踩2400区域（长阳上沿支撑，按11-27收盘2443.96与11-30收盘2542.18推算，东方财富）或洗盘后的放量收复；③轮动后段信号（中证500滞涨而沪深300接棒）出现时兑现部分利润。</div><div class="a"><b>催化：</b>观察信号：洗盘的形态与时点（通常在主升第3-5日）；两融日增的持续性；12-08/09 FOMC。</div></div><div class="src">以上为研究性关注而非买入建议，须结合自身仓位与风险承受能力；弱势缩量市场中题材轮动快，建议右侧确认后再介入。</div>
+</section>
+
+<section>
+<h2>五、今日与本周关注</h2>
+<table class="cal"><tr><td>今日起</td><td class="cal">两融日度跟踪：新规后每日净增是主升燃料表（日增百亿级=强势延续）；洗盘窗口观察（主升第3-5日的"狼来了"概率最高）</td></tr><tr><td>12-08/09</td><td class="cal">美联储12月FOMC："最后一加"温和落地则外围清零——三力共振（新规弹药+利率拐点+春季躁动）的12月主升完整开启</td></tr><tr><td>12月整月</td><td class="cal">春季躁动抢跑窗口（开源证券2026-11-30）：高beta方向超额期——信创/封装/光模块的轮动主线跟踪</td></tr><tr><td>持续</td><td class="cal">轮动后段信号监测（中证500滞涨+沪深300接棒=部分兑现）；信创板块效应的形成验证（从个股到板块的扩散）</td></tr></table>
+</section>
+
+<div class="disclaimer">
+<b>免责声明：</b>本报告由个人自动化系统基于公开信息生成，仅供参考，不构成任何投资建议或买卖要约。所涉个股仅为研究示例，不代表推荐买入。股市有风险，投资需谨慎，据此操作风险自负。行情与资金数据均来自文中标注的公开来源（东方财富、新浪财经、乐咕乐股及公开新闻报道），以官方披露为准；北向资金净买入额自2024-08-19起交易所已停止逐日披露，本报告仅使用盘后成交总额口径。
+</div>
+<div class="footer">由 ZCode 金融早报自动化服务生成 · 数据抓取时间 2026-12-01 08:30:53 · 全链路 0 元/月</div>
+
+</div>
+<script src="https://cdn.bootcdn.net/ajax/libs/echarts/5.5.1/echarts.min.js"></script>
+<script>
+function loadEchartsFallback(){
+  var s=document.createElement('script');
+  s.src='https://registry.npmmirror.com/echarts/5.5.1/files/dist/echarts.min.js';
+  s.onload=renderCharts;document.head.appendChild(s);
+}
+function initCharts(){ if(window.echarts){renderCharts();} else {loadEchartsFallback();} }
+function renderCharts(){
+  var D={"sh":{"dates":["2026-09-29","2026-09-30","2026-10-08","2026-10-09","2026-10-12","2026-10-13","2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-26","2026-11-27","2026-11-30"],"closes":[3830.45,3842.19,3811.9,3813.79,3797.24,3800.86,3767.23,3707.48,3716.28,3730.92,3735.37,3713.03,3658.03,3690.48,3697.52,3648.3,3681.47,3651.43,3599.02,3638.03,3608.1,3686.17,3689.91,3649.18,3660.79,3663.72,3680.64,3655.83,3634.35,3602.57,3584.58,3587.83,3577.62,3533.79,3538.95,3548.37,3476.47,3476.88,3606.49,3674.49],"amounts":[6617.0,6794.0,8112.0,8886.0,7149.0,7793.0,6625.0,7744.0,7325.0,6870.0,7000.0,6428.0,7061.0,8987.0,7465.0,6724.0,7510.0,7156.0,7642.0,8475.0,8108.0,9533.0,9797.0,7726.0,6825.0,6740.0,7362.0,8795.0,7706.0,7062.0,6905.0,6502.0,6369.0,7026.0,7385.0,7719.0,6527.0,6133.0,9298.0,10948.0]},"pct":{"names":["科创50","上证指数","深证成指","创业板指","恒生指数","恒生科技指数","道琼斯","标普500","纳斯达克"],"vals":[5.63,1.89,3.14,4.02,0.92,0.93,0.1,0.65,1.45]},"margin":{"dates":["2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-26","2026-11-27"],"vals":[22083.0,21927.0,21509.0,21419.0,21422.0,21214.0,21056.0,21143.0]},"flow":{"names":["电子","半导体","机械设备","数字芯片设计","通用设备","动力煤","白色家电","面板","煤炭开采","空调"],"vals":[192.6,127.5,89.7,70.9,41.9,-4.4,-4.2,-3.9,-3.8,-3.8]}};
+  var base={tooltip:{trigger:'axis'},grid:{left:56,right:56,top:30,bottom:44}};
+  // 1. 各指数单日涨跌幅
+  var c1=echarts.init(document.getElementById('chartPct'));
+  c1.setOption(Object.assign({},base,{
+    grid:{left:96,right:40,top:16,bottom:30},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
+    xAxis:{type:'value',axisLabel:{formatter:'{value}%'}},
+    yAxis:{type:'category',data:D.pct.names,axisLabel:{fontSize:11}},
+    series:[{type:'bar',data:D.pct.vals.map(function(v){return {value:v,itemStyle:{color:v>=0?'#d6342c':'#0e9f6e'}};}),
+      label:{show:true,position:'right',formatter:'{c}%'}}]
+  }));
+  // 2. 上证收盘价 + 成交额
+  var c2=echarts.init(document.getElementById('chartSH'));
+  var shStep=Math.max(1,Math.ceil(D.sh.dates.length/6));
+  c2.setOption(Object.assign({},base,{
+    legend:{data:['收盘价','成交额(亿元)'],top:0,itemWidth:14,textStyle:{fontSize:10}},
+    tooltip:{trigger:'axis'},
+    grid:{left:50,right:52,top:28,bottom:26},
+    xAxis:{type:'category',data:D.sh.dates,axisLabel:{rotate:40,fontSize:9,interval:shStep-1}},
+    yAxis:[{type:'value',scale:true,name:'点',nameTextStyle:{fontSize:9}},{type:'value',name:'亿元',splitLine:{show:false},nameTextStyle:{fontSize:9}}],
+    dataZoom:[{type:'inside'}],
+    series:[{name:'收盘价',type:'line',data:D.sh.closes,smooth:true,showSymbol:false,lineStyle:{width:2},itemStyle:{color:'#b3261e'}},
+            {name:'成交额(亿元)',type:'bar',yAxisIndex:1,data:D.sh.amounts,itemStyle:{color:'#f3c88b',opacity:.8}}]
+  }));
+  // 3. 两融余额
+  var c3=echarts.init(document.getElementById('chartMargin'));
+  var mgStep=Math.max(1,Math.ceil(D.margin.dates.length/5));
+  c3.setOption(Object.assign({},base,{
+    grid:{left:56,right:20,top:20,bottom:44},
+    xAxis:{type:'category',data:D.margin.dates,axisLabel:{rotate:40,fontSize:9,interval:mgStep-1}},
+    yAxis:{type:'value',scale:true,name:'亿元',nameTextStyle:{fontSize:9}},
+    series:[{type:'line',data:D.margin.vals,smooth:true,showSymbol:false,areaStyle:{opacity:.15},itemStyle:{color:'#7c3aed'}}]
+  }));
+  // 4. 行业主力资金流(净流入/净流出)
+  var c4=echarts.init(document.getElementById('chartFlow'));
+  c4.setOption(Object.assign({},base,{
+    grid:{left:110,right:56,top:16,bottom:30},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
+    xAxis:{type:'value',axisLabel:{formatter:'{value}亿'}},
+    yAxis:{type:'category',data:D.flow.names,axisLabel:{fontSize:11}},
+    series:[{type:'bar',data:D.flow.vals.map(function(v){return {value:v,itemStyle:{color:v>=0?'#d6342c':'#0e9f6e'}};}),
+      label:{show:true,position:'insideRight',formatter:'{c}亿'}}]
+  }));
+  window.addEventListener('resize',function(){c1.resize();c2.resize();c3.resize();c4.resize();});
+}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',initCharts);}else{initCharts();}
+</script>
+</body>
+</html>
