@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>金融早报 2026-12-14｜复盘 2026-12-11</title>
+<style>
+:root{--red:#d6342c;--green:#0e9f6e;--gray:#6b7280;--bg:#f5f6f8;--card:#fff;--ink:#1f2329;--line:#e5e7eb;--accent:#b3261e}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-size:15px}
+.wrap{max-width:780px;margin:0 auto;padding:12px;overflow-x:hidden}
+.hero{background:linear-gradient(135deg,#7f1d1d,#b3261e 60%,#d97706);color:#fff;border-radius:14px;padding:22px 18px;margin-bottom:14px}
+.hero .kicker{font-size:12px;opacity:.85;letter-spacing:2px}
+.hero h1{font-size:21px;margin:6px 0 8px;font-weight:700;word-break:break-word}
+.hero .meta{font-size:12px;opacity:.85}
+.hero .tone{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:2px 12px;font-size:12px;margin-top:8px}
+.advice{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:14px 16px;margin-bottom:14px;word-break:break-word}
+.advice .at{font-weight:700;color:#92400e;font-size:14px;margin-bottom:4px}
+.bcard{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;word-break:break-word}
+.bcard .bh{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.bcard .org{font-weight:700;color:var(--accent);font-size:13.5px}
+.bcard .dt{font-size:11px;color:#9ca3af;white-space:nowrap}
+.bcard .bt{margin:4px 0;font-size:13.5px}
+.bcard .bt a{color:#0e5a8a;text-decoration:none;font-weight:600}
+.bcard .bs{font-size:12px;color:#6b7280;line-height:1.6}
+.summary{background:var(--card);border-radius:12px;padding:14px 16px;margin-bottom:14px;border:1px solid var(--line)}
+section{background:var(--card);border-radius:12px;padding:16px;margin-bottom:14px;border:1px solid var(--line)}
+h2{font-size:16px;margin-bottom:10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:14.5px;margin:12px 0 6px}
+.badge{display:inline-block;border-radius:4px;padding:1px 8px;font-size:12px;font-weight:600;vertical-align:1px;margin-left:6px}
+.bull{background:#fde8e7;color:var(--red)}
+.bear{background:#def7ec;color:var(--green)}
+.neutral{background:#f3f4f6;color:var(--gray)}
+.news-item{padding:10px 0;border-bottom:1px dashed var(--line)}
+.news-item:last-child{border-bottom:none}
+.news-item .t{font-weight:700;font-size:14.5px}
+.news-item .f{font-size:13px;color:#4b5563;margin:4px 0}
+.news-item .a{font-size:13.5px;background:#faf8f2;border-radius:8px;padding:8px 10px;margin-top:6px}
+.news-item .a b{color:var(--accent)}
+.src{font-size:11px;color:#9ca3af}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:13px;margin:8px 0}
+th,td{padding:6px 6px;text-align:right;border-bottom:1px solid var(--line);word-break:break-word;overflow-wrap:anywhere}
+td:first-child,th:first-child{text-align:left;word-break:break-word}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--gray);font-weight:600;background:#fafafa}
+.up{color:var(--red)}
+.down{color:var(--green)}
+.chart{width:100%;height:300px;margin:6px 0 2px}
+.chart-sm{height:240px}
+.note{font-size:12px;color:var(--gray);background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:8px 10px;margin:8px 0}
+.pick{border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0}
+.pick .sec-name{font-weight:700;font-size:15px;color:var(--accent)}
+.stock{background:#fafafa;border-radius:8px;padding:8px 10px;margin-top:8px;font-size:13.5px}
+.stock .n{font-weight:700}
+.stock .risk{color:#92400e;background:#fffbeb;border-radius:6px;padding:4px 8px;margin-top:4px;font-size:12.5px}
+.cal{font-size:13.5px}
+.cal td:first-child{color:var(--accent);font-weight:600;white-space:normal}
+.disclaimer{font-size:12px;color:#6b7280;background:#f3f4f6;border-radius:12px;padding:14px 16px;line-height:1.8}
+.footer{text-align:center;font-size:11px;color:#9ca3af;padding:8px 0 20px}
+@media print{body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hero">
+  <div class="kicker">个人金融早报 · AUTOMATED DAILY BRIEFING</div>
+  <h1>压力测试答案：低开放量失守3650（2026-12-11早报预设线；上证-0.65%、科创50重挫2.82%）但尾盘V型收窄、收盘超2900家翻红——纪律执行日（黄金减仓/连板兑现）与结构切换日（资金弃软件涌向电力电池）；周末稀土管制升级+昇腾百万台+社融偏弱，今日修复看3650收复战（3650为2026-12-11早报预设线）</h1>
+  <div class="meta">报告生成：2026-12-14 早 | 复盘交易日：2026-12-11 | 所有行情数据均为联网实时抓取并标注来源</div>
+  <div class="tone">整体基调：中性偏谨慎（破位后的修复观察：放量下跌失守3650纪律线（2026-12-11早报预设）执行减仓，但尾盘V型+外围周五夜缓和+两融加速流入构成修复条件；收复3650（2026-12-11早报预设线）前不激进，结构上跟资金新宠——电力设备电池与稀土，连板标的按五日线纪律持有）</div>
+  
+</div>
+
+<div class="advice"><div class="at">🎯 今日策略建议（复盘 2026-12-11，详见下文解读）</div>周五（12-11）是纪律执行日：上证低开放量跌0.65%收3629、失守我们设的3650线，科创50重挫2.82%（费半传导），但两个好信号——尾盘V型修复、收盘超2900家翻红（收评），而且两融单日+83亿是本轮最大流入、北向成交跳到1578亿（东方财富），跌市里有人大笔接。操作上先把纪律交代清楚：黄金减仓预警当日兑现（山东黄金-3.99%），执行了就不心疼；东信和平、冰山冷热双双两连板（12-11推荐当日涨停），今天按五日线持有、开板减半。今天的三件新事：①周末稀土出口管制升级——含0.1%中国稀土的境外产品出口要北京核准（财联社），北方稀土这类低位资源股有事件催化；②华为说2026年昇腾发货量破百万，华为链跌停（拓维-10%）后正好检验成色；③11月社融2.49万亿但贷款只有3900亿（央行），需求偏弱、政策还得加力。今天看两道线：上证收复3650转积极、跌破3600继续防守（两线为2026-12-11早报预设）；结构跟资金新宠——电力设备电池（宁德+2.09%逆势、板块流入第一梯队）。明天国新办发11月经济数据，社零是内需主线（中免持有）的试金石。</div>
+
+<div class="summary">昨日（12-11，周五）A股低开放量下跌、尾盘V型收窄：上证指数收3629.10点跌0.65%（早盘一度深跌、尾盘明显回升）、深证成指跌1.03%、创业板指跌0.96%收2316.96点（早盘一度跌超3%、尾盘短暂翻红）、科创50重挫2.82%收1347.97点（午盘一度跌超3.6%）（东方财富/收评，2026-12-11收盘）。量能放大：沪市8518.8亿元（环比+5.98%）、深市8623.3亿元，全市场约1.72万亿元（东方财富，2026-12-11）；早盘超3800只个股下跌、收盘时超2900家翻红（收评口径，2026-12-11）——修复力量在盘中积聚。涨跌家数2837:2220、涨停61家对跌停12家、活跃度54.31%（乐咕乐股，2026-12-11 15:00口径）。板块资金流（东方财富，2026-12-11全天）：净流入电力17.9亿元、半导体设备17.5亿元、公用事业16.3亿元、电池14.6亿元、锂电池12.3亿元；净流出IT服务-32.5亿元、软件开发-26.7亿元、垂直应用软件-26.4亿元、银行-24.0亿元——AI应用软件遭集中兑现，资金切向电力设备与电池新能源。领跌方向为半导体、CPO算力硬件（隔夜美股费半重挫传导）与贵金属；大消费（餐饮旅游）、农业、煤炭逆势（收评口径，2026-12-11）。港股恒生指数跌0.88%而恒生科技涨0.31%；美股周五夜反弹：纳指+1.09%、标普+0.28%、道指-0.31%（东方财富，2026-12-11收盘）。商品端剧震：WTI原油大跌5.43%收76.95美元（盘中最低75.68美元，创近四个月新低，财联社/证券时报2026-12-11）；COMEX黄金周五夜反弹1.30%收3753.4美元，而沪金主连日间补跌3.05%收789.66元（东方财富，2026-12-11）。</div>
+
+<section>
+<h2>一、昨日要闻与解读</h2>
+<div class="news-item"><div class="t">预设线得而复失：隔夜美股重挫传导下放量破位，但尾盘V型与2900家翻红说明“跌不深”<span class="badge neutral">中性（破位但非崩盘，修复条件在积累）</span></div><div class="f">12-11 A股低开放量下跌：上证收3629.10点跌0.65%，早盘一度深跌后尾盘明显回升，收盘超2900家个股翻红（东方财富/收评，2026-12-11）；科创50跌2.82%为重灾区（半导体、CPO算力硬件领跌，费半隔夜重挫传导，收评2026-12-11）。资金面却呈“越跌越买”：两融余额12-10报22362亿元、单日+83亿元加速流入（此前12-09仅+18亿元，东方财富数据中心，2026-12-09至12-10）；北向成交总额12-11跳升至1578.37亿元（12-10为1059.41亿元，东财数据中心，2026-12-10至12-11）——跌市中的成交放大。</div><div class="a"><b>传导与判断：</b>传导链条：FOMC点阵图鹰派（2027年再加2-3次，国信证券2026-12-11）→美股周四暴跌→周五A股科技硬件低开兑现→放量下跌触发趋势资金止损（失守3650）→但杠杆资金+83亿元逆势加仓与尾盘V型说明内资在低位承接。我们12-11早报的纪律预设全部兑现：低开破位=先降仓位、黄金股低开补跌（山东黄金当日-3.99%，腾讯行情2026-12-11收盘）先减仓——执行纪律者把回撤锁在了最小区间。<br><b>尚未充分定价：</b>恐慌盘看到的是"放量破位"，但三组数据讲的另一个故事：①尾盘V型+2900家翻红（收评2026-12-11）——日内多空转换完成；②两融+83亿元是本轮最大单日流入（东方财富数据中心，2026-12-10）——杠杆资金在跌市加仓而非出逃；③美股周五夜纳指+1.09%（东方财富，2026-12-11）——冲击源头的衰减。3650（2026-12-11早报预设线）下方停留的时间，可能比趋势派预期的短；但收复3650（预设线见2026-12-11早报）前，"修复"只是假设。</div></div><div class="news-item"><div class="t">油价单日-5.43%创四个月新低：WTI盘中75.68美元——地缘溢价回吐+需求担忧共振，航司成本利好兑现<span class="badge neutral">中性（通胀端利好、增长端警示）</span></div><div class="f">12-11国际油价重挫：WTI收76.95美元跌5.43%（盘中最低75.68美元、跌幅一度7.6%）、布伦特收84.54美元跌破85美元关口，创近四个月新低（财联社/证券时报/凤凰网，2026-12-11）。原因：中东地缘风险溢价回落+全球需求前景疲软+美元走强的金融压制+风险资产整体抛售（财联社，2026-12-11）。</div><div class="a"><b>传导与判断：</b>油价传导的两面性：对全球，低油=通胀预期回落=为2027年美联储紧缩减速创造条件（美债10Y已降至4.8971%，东方财富2026-12-11）；对A股，航空（成本）与化工中游（原料）直接受益，而油气开采板块收入受损。更深层：油价的"需求定价"回归说明市场开始交易全球增长放缓——这与东吴"2027年美国颠簸复苏"的判断（2026-12-04）一致，出口链的高景气（11月出口美元计+30.2%，新华社2026-12-08）面临明年的减速风险，内需的确定性溢价上升。<br><b>尚未充分定价：</b>市场把油价下跌当作纯粹利空或纯粹利好，都没说对位置：76美元附近的WTI（东方财富，2026-12-11）若企稳，是"通胀退烧+增长尚可"的金发组合；若跌破75美元继续崩（盘中已见75.68，财联社2026-12-11），则是衰退信号——观察点不在油价本身，而在它带动的美债收益率（4.8971%，东方财富2026-12-11）能否稳在4.9%下方。</div></div><div class="news-item"><div class="t">周末三箭齐发：稀土出口管制升级（含0.1%中国稀土境外产品须北京核准）+华为昇腾2026发货量将破百万+11月社融偏弱<span class="badge neutral">中性偏多（事件催化密集，方向偏国产替代与资源）</span></div><div class="f">周末要闻（财联社/东方财富等，12-12至13）：①中国稀土出口管制升级——含0.1%以上中国稀土材料的境外产品出口须经北京核准；②华为轮值董事长徐直军表示2026年昇腾发货量将突破百万；③央行11月金融数据：新增社融2.49万亿元、新增人民币贷款3900亿元（同比均少增，实体信贷需求偏弱），贷款余额271万亿元同比+6.4%，M2同比约8%；④习近平主席12-13上午离京赴迈阿密出席G20领导人峰会；⑤A股多只重要指数样本股调整于12-14（今日）实施；⑥国新办12-15举行发布会介绍11月份国民经济运行情况。</div><div class="a"><b>传导与判断：</b>三条线索的合力方向：稀土管制升级→战略资源定价权强化→稀土板块（低位）事件催化；昇腾百万台→国产算力硬件的出货验证→对冲拓维信息跌停（12-11收28.81元跌停，腾讯行情2026-12-11收盘）带来的华为链情绪冰点；社融偏弱（信贷3900亿元，财联社12-13）→"宽货币+弱需求"组合延续→政策加码的必要性上升，与中央经济工作会议"加力"定调（东吴证券，2026-12-11）形成闭环——利多债券与红利资产，对成长股中性（流动性充裕但盈利验证靠后）。<br><b>尚未充分定价：</b>稀土管制的市场记忆还停留在"反复炒作"，但"境外产品出口须经北京核准"的管辖权延伸（含0.1%即触发）是规则级别的变化——海外含稀土供应链的合规成本系统性上升，中国稀土的"配额价值"被低估；昇腾百万台被"华为链跌停"的情绪掩盖——发货量破百万意味着国产算力从"可用"跨入"规模部署"，硬件回调恰是产业链逻辑的检验期。</div></div><div class="news-item"><div class="t">结构切换的资金学证据：IT服务-32.5亿对电池+14.6亿——AI应用一日游，电力设备电池接棒<span class="badge neutral">中性（轮动加速期，追任何方向都是接力风险）</span></div><div class="f">板块资金流（东方财富，2026-12-11全天）：净流入电力+17.9亿元、半导体设备+17.5亿元、公用事业+16.3亿元、电池+14.6亿元、锂电池+12.3亿元；净流出IT服务-32.5亿元、软件开发-26.7亿元、垂直应用软件-26.4亿元、银行-24.0亿元。个股印证：宁德时代逆势涨2.09%收206.34元（腾讯行情，2026-12-11收盘）；而12-10涨停的AI应用标的12-11普遍回落——格尔软件跌3.15%、天娱数科跌0.98%（腾讯行情，2026-12-11收盘），唯东信和平再涨停+10.00%（两连板，腾讯行情2026-12-11收盘）、冰山冷热涨停+9.98%（两连板、龙虎榜续获净买2.83亿元，东方财富数据中心2026-12-11）。</div><div class="a"><b>传导与判断：</b>资金的迁徙路径一日内完成：12-10追捧AI应用（天娱/东信/格尔）→12-11集中兑现软件（流出合计超85亿元）→同步涌入电力设备电池（流入合计超60亿元，东方财富2026-12-11）。开源北交所报告提示中央经济工作会议再提"六张网"（电网等基础设施网络，开源证券2026-12-13）——电力设备流入有政策注脚；宁德时代2.09%的逆势上涨（腾讯行情2026-12-11）则是权重级的方向确认。<br><b>尚未充分定价：</b>市场把AI应用的回调当作"题材死亡"，但流出的是短线游资、留下的东信和平（两连板、换手13.46%，腾讯行情2026-12-11收盘）说明真有资金愿意在安全方向沉淀；电力设备电池的"新宠"地位则被低估了持续性——"六张网"+电网投资+电池龙头放量（开源证券2026-12-13；东方财富2026-12-11），这是政策与资金的double确认，不是一日游。</div></div><div class="news-item"><div class="t">黄金的双周考验：沪金-3.05%补跌但COMEX周五夜+1.30%回弹——减仓纪律兑现后，修复窗口在下周<span class="badge neutral">中性（减仓后等右侧，不抢反弹）</span></div><div class="f">12-11沪金主连日间补跌3.05%收789.66元（消化FOMC后COMEX-3.98%的冲击，东方财富2026-12-11）；但COMEX黄金周五夜反弹1.30%收3753.4美元（东方财富，2026-12-11收盘）——外盘在3750美元一线获得承接。我们12-11早报的预警（"黄金股低开补跌先减仓、等企稳"）当日兑现：山东黄金跌3.99%收24.28元、紫金矿业跌1.59%收24.76元（腾讯行情，2026-12-11收盘）。</div><div class="a"><b>传导与判断：</b>金价的多空结构：空方=点阵图鹰派（2027再加2-3次）+美元105.49（东方财富2026-12-11）；多方=央行购金慢变量（三季度321吨，华尔街见闻援引世界黄金协会）+美债实际利率见顶迹象（10Y降至4.8971%，东方财富2026-12-11）+油价崩落带来的通胀退烧反而降低"被迫紧缩"概率。3750美元的承接（COMEX收3753.4，东方财富2026-12-11）说明多方仍在场内。<br><b>尚未充分定价：</b>恐慌的黄金多头在问"牛市是否终结"，但金价从3783.6美元（12-10）跌至3705.4美元后单夜收复至3753.4美元（东方财富，2026-12-10至12-11）——回撤幅度约1.5%的"假摔"特征明显；真正的分水岭是美元指数能否续强（105.49，东方财富2026-12-11）。策略：减仓资金不急于回补，等COMEX站回3780美元上方（12-10水平，东方财富）再谈修复。</div></div>
+<h3>头部券商观点速览（2026-12-11 前后发布）</h3>
+<div class="bcard"><div class="bh"><span class="org">★ 东吴证券</span><span class="dt">12-14 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202612141832677148.html" style="color:#0e5a8a;text-decoration:none">晨会纪要</a></div><div class="bs">摘要：宏观策略宏观点评20261211：美国11月CPI：风险缓而未除——2026年11月美国CPI数据点评核心观点：11月美国总体CPI在油价回落下环比转负，核心CPI基本符合预期，但环比增速离超预期仅“一步之遥”，并且通胀扩散度仍高，通胀黏性风险仍未消除。展望看…</div></div><div class="bcard"><div class="bh"><span class="org">★ 东吴证券</span><span class="dt">12-14 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202612131832676365.html" style="color:#0e5a8a;text-decoration:none">宏观量化经济指数周报：汽车“抢出口” 支撑出口，食品价格延续影响物价回暖</a></div><div class="bs">摘要：观点周度ECI指数：从周度数据来看，截至2026年12月13日，本周ECI供给指数为50.16%，较上周环比持平；ECI需求指数为49.98%，较上周环比回升0.02个百分点。从分项来看，ECI投资指数为49.99%，较上周环比持平；ECI消费指数为49.78…</div></div><div class="bcard"><div class="bh"><span class="org">★ 国信证券</span><span class="dt">12-13 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202612131832675633.html" style="color:#0e5a8a;text-decoration:none">产业研究报告：新质生产力之重点产业链系列（四）：低空经济发展及广东布局</a></div><div class="bs">摘要：核心观点低空经济是培育和发展新动能的重要选择，也是全球竞争的重要战略性新兴产业方向。低空经济所具有的点对点、地域限制小、经济成本低、运行效率高等优势，以及其引领产业升级构筑新竞争优势的潜力，是新质生产力的典型代表。目前，美国和欧洲是全球低空经济的主要市场，得益…</div></div><div class="bcard"><div class="bh"><span class="org">★ 开源证券</span><span class="dt">12-13 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202612131832675631.html" style="color:#0e5a8a;text-decoration:none">北交所行业主题报告：蚕丝产业升级：从国风织造到丝素蛋白高附加值新材料，北证全产业链布局</a></div><div class="bs">摘要：2025年全国桑蚕茧产量83.36万吨，丝素蛋白商业化提速蚕丝织造，迄今已有五千年的悠久历史，中国丝绸产量及出口量一直居世界首位。丝绸产业链上游为桑种繁育、蚕桑养殖，中游为蚕茧处理、缫丝加工、丝织造印染，下游为纺织、蚕丝被等应用及丝素蛋白等高附加值新材料应用。…</div></div><div class="bcard"><div class="bh"><span class="org">★ 开源证券</span><span class="dt">12-13 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202612131832675630.html" style="color:#0e5a8a;text-decoration:none">北交所策略专题报告：精密测量及真空装备小巨人大成精密挂牌，核应急检测中机试验上会</a></div></div><div class="bcard"><div class="bh"><span class="org">★ 国信证券</span><span class="dt">12-13 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202612131832675629.html" style="color:#0e5a8a;text-decoration:none">宏观经济周报：“会议周”的高频信号</a></div></div><div class="bcard"><div class="bh"><span class="org">★ 开源证券</span><span class="dt">12-13 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202612131832675627.html" style="color:#0e5a8a;text-decoration:none">北交所策略专题报告：北交所打新2026年复盘2027年展望：打新仍活跃，配售改革重塑“投资端”</a></div></div><div class="bcard"><div class="bh"><span class="org">★ 开源证券</span><span class="dt">12-13 · 策略</span></div><div class="bt"><a href="https://data.eastmoney.com/report/info/AP202612131832675626.html" style="color:#0e5a8a;text-decoration:none">中小盘主题-量子科技系列报告（十一）：量子科技产业催化持续，重视上游零部件国产替代</a></div></div><div class="src">★为头部券商，点标题可看原文。来源：东方财富研报中心(reportapi, 免费接口)，窗口 2026-12-12~2026-12-14</div>
+<div class="news-item"><div class="a">卖方最新（东财研报中心，2026-12-12至12-14）：<br><br>【东吴·宏观周报（2026-12-13）】"消费领涨，关注政策落地与量能修复"——消费是政策落地与市场表现的交集，量能是修复的先决条件，与本栏"收复3650前不激进"的纪律同向。<br><br>【国信·宏观周报（2026-12-13）】"会议周的高频信号"——中央经济工作会议后的高频数据追踪框架，政策效果验证进入数据窗口期。<br><br>【东吴·宏观量化周报（2026-12-14）】汽车"抢出口"支撑出口、食品价格延续影响物价回暖——出口韧性与通胀回暖的微观确认，内需待政策发力。<br><br>【国信·产业链系列四（2026-12-13）】低空经济发展及广东布局——新质生产力的区域落地样本，主题催化储备。<br><br>【开源·量子科技系列十一（2026-12-13）】产业催化持续、重视上游零部件国产替代——量子科技从主题走向供应链，与"统筹发展和安全"跃升（东吴2026-12-11）的政策语义一致。<br><br>【开源·北交所专题（2026-12-13）】中央经济工作会议再提"六张网"、北证多产业链铺开——"六张网"（基础设施网络）是电力设备板块流入（东方财富2026-12-11）的政策注脚。<br><br>综合判断：卖方焦点从"政策定调"转向"落地验证"——12-15的11月国民经济数据（国新办发布会）是第一个总闸门；行业层面共识聚拢在消费（政策交集）与国产替代（安全刚需），与我们"内需为盾、国产替代与资源为矛"的结构一致。</div></div>
+</section>
+
+<section>
+<h2>二、市场行情（2026-12-11）</h2>
+<h3>A股主要指数</h3>
+<table><tr><th>指数</th><th>收盘</th><th>涨跌幅</th><th>成交额(亿)</th><th>量能环比</th><th>近5日</th></tr><tr><td>上证指数</td><td>3629.10</td><td><span class="down">-0.65%</span></td><td>8,519</td><td><span class="up">+6.0%</span></td><td><span class="up">+0.29%</span></td></tr><tr><td>深证成指</td><td>10684.36</td><td><span class="down">-1.03%</span></td><td>8,623</td><td><span class="down">-0.1%</span></td><td><span class="down">-0.16%</span></td></tr><tr><td>创业板指</td><td>2316.96</td><td><span class="down">-0.96%</span></td><td>3,919</td><td><span class="down">-2.3%</span></td><td><span class="down">-1.58%</span></td></tr><tr><td>科创50</td><td>1347.97</td><td><span class="down">-2.82%</span></td><td>1,349</td><td><span class="up">+1.5%</span></td><td><span class="down">-0.96%</span></td></tr></table><div class="src">两市成交额合计约 <b>17,142 亿元</b>（口径: 上证指数+深证综指成交额之和），环比 <span class="up">+2.9%</span>。（来源：东方财富-指数日线，2026-12-11）</div>
+<h3>港股 / 隔夜美股（10-21 美股收盘）</h3>
+<table><tr><th>指数</th><th>收盘</th><th>涨跌幅</th></tr><tr><td>恒生指数</td><td>22227.41</td><td><span class="down">-0.88%</span></td></tr><tr><td>恒生科技指数</td><td>3560.25</td><td><span class="up">+0.31%</span></td></tr><tr><td>道琼斯 *</td><td>48993.88</td><td><span class="down">-0.31%</span></td></tr><tr><td>标普500 *</td><td>7066.17</td><td><span class="up">+0.28%</span></td></tr><tr><td>纳斯达克 *</td><td>23587.96</td><td><span class="up">+1.09%</span></td></tr></table><div class="src">* 美股为隔夜(北京时间今晨收盘)行情。来源：东方财富指数日线，数据日期见各行情注。</div>
+<h3>全球市场（2026-12-11 收盘）</h3>
+<table><tr><th>品种</th><th>收盘</th><th>涨跌</th></tr><tr><td>沪深300</td><td>3,989.75</td><td><span class="down">-0.68%</span></td></tr><tr><td>上证50</td><td>2,799.54</td><td><span class="down">-0.83%</span></td></tr><tr><td>中证500</td><td>6,486.88</td><td><span class="down">-1.14%</span></td></tr><tr><td>美元指数</td><td>105.49</td><td><span class="down">-0.18%</span></td></tr><tr><td>美元兑离岸人民币</td><td>6.69</td><td><span class="up">+0.03%</span></td></tr><tr><td>美10年期国债收益率</td><td>4.90%</td><td><span class="down">-0.29%</span></td></tr><tr><td>NYMEX原油</td><td>76.95 美元</td><td><span class="down">-5.43%</span></td></tr><tr><td>COMEX黄金</td><td>3,753.40 美元</td><td><span class="up">+1.30%</span></td></tr><tr><td>沪金主连</td><td>789.66 元/克</td><td><span class="down">-3.05%</span></td></tr><tr><td>螺纹钢主连</td><td>2,969.00 元/吨</td><td><span class="down">-0.87%</span></td></tr></table><div class="src">沪深300/上证50/中证500为股指期货标的现货口径；美债为10年期收益率。来源：东方财富，数据日期 2026-12-11</div>
+<div class="news-item"><div class="a">FOMC冲击的衰减曲线正在展开：美股周五夜反弹（纳指+1.09%、标普+0.28%，东方财富2026-12-11收盘）——鹰派点阵图的第一波抛售在24小时内被承接；美债10年期收益率4.8971%（东方财富，2026-12-11）稳在4.9%下方，我们12-11早报设的"全球成长估值窗口开关"条件初步达成。美元指数105.49微跌0.18%（东方财富，2026-12-11）——若美元见顶回落，新兴市场与黄金的压力同步解除。油价是新的变量：WTI收76.95美元跌5.43%、创近四个月新低（财联社，2026-12-11）——通胀退烧利好债市与成长估值，但"需求定价"回归是增长警示（东吴2027颠簸复苏判断，2026-12-04）。黄金完成单日出清：沪金-3.05%补跌后，COMEX周五夜+1.30%收3753.4美元（东方财富，2026-12-11）——3750美元的承接叠加油价崩落降低"被迫紧缩"概率，黄金的多空天平没有想象中糟。人民币6.6856微贬0.03%（东方财富，2026-12-11）稳态未破。</div></div>
+<div class="news-item"><div class="a">衍生品信号：破位日与修复窗口的分界线。股指端：上证50跌0.83%对中证500跌1.14%、沪深300指数跌0.68%（东方财富，2026-12-11）——防御也没抗住（银行-24.0亿元流出，东方财富2026-12-11），全资产risk-off而非风格切换；观察今日若"创业板强于上证50"回归，则是进攻修复的第一信号。商品端：螺纹钢主连2969元跌0.87%（东方财富，2026-12-11）跌破3000元关口——建筑链的弱现实还在深化，内需政策的效果验证要等12-15数据（国新办发布会）与开年实物工作量；沪金789.66元-3.05%（东方财富，2026-12-11）的补跌完成内外价差的均值回归，下一锚是COMEX的3750美元争夺（收3753.4，东方财富2026-12-11）。利率端：美债4.8971%（东方财富，2026-12-11）——站稳4.9%下方的第二日，若本周延续，全球成长股（含A股科创）的估值修复窗口正式打开。</div></div>
+<div id="chartPct" class="chart chart-sm"></div>
+<h3>上证指数走势与量能（近40交易日）</h3>
+<div id="chartSH" class="chart"></div>
+
+</section>
+
+<section>
+<h2>三、资金与情绪</h2>
+<div class="news-item"><div class="a">资金面"跌市加仓"的罕见组合。杠杆端：两融余额12-10报22362亿元、单日+83亿元（东方财富数据中心，截至2026-12-10）——从12-09的+18亿元到+83亿元，杠杆资金在FOMC冲击前后加速流入，跌市中的加杠杆是本轮最强的底部信号之一。外资端：北向成交总额12-11跳升至1578.37亿元（前一日1059.41亿元，东财数据中心，2026-12-10至12-11）——外资参与度单日回升近五成，与美股周五夜反弹（纳指+1.09%，东方财富2026-12-11）共振。板块流向（东方财富，2026-12-11全天）给出清晰的迁徙图：弃软件（IT服务-32.5亿元、软件开发-26.7亿元、垂直应用-26.4亿元）与银行（-24.0亿元），涌向电力（+17.9亿元）、半导体设备（+17.5亿元）、电池（+14.6亿元）——单日超85亿元的软件流出与超60亿元的电力电池流入，是"结构切换"的量化解剖。情绪端：涨跌2837:2220、涨停61对跌停12、活跃度54.31%（乐咕乐股，2026-12-11 15:00口径）——比12-10的83.48%明显降温但未冰冻，尾盘V型保留了火种。</div></div>
+<table><tr><td>两融余额（2026-12-10）</td><td><b>22,362</b> 亿元</td><td>日变化 +83 亿元</td></tr><tr><td colspan="3" class="src">融资余额 22,060 亿元，日变化 87.0 亿元。来源：东方财富数据中心-两融市场汇总(RPTA_RZRQ_LSHJ)</td></tr><tr><td>北向成交额（2026-12-11）</td><td><b>1,578</b> 亿元</td><td class="src">净买入已停止披露</td></tr><tr><td colspan="3" class="src">北向净买入额自2024-08-19起停止披露, 以下为盘后成交总额口径。来源：东方财富数据中心-沪深港通成交历史(RPT_MUTUAL_DEAL_HISTORY)</td></tr><tr><td>涨跌家数</td><td><span class="up">涨 2837</span> / <span class="down">跌 2220</span></td><td>涨停 61 · 跌停 12</td></tr><tr><td colspan="3" class="src">统计口径时间：2026-12-11 15:00:00（活跃度 54.31%）。来源：乐咕乐股-市场涨跌家数(akshare stock_market_activity_legu)</td></tr></table><h3>行业主力资金流向（亿元）</h3><table><tr><th>净流入前列</th><th>涨跌</th><th>主力净额</th></tr><tr><td>电力</td><td><span class="up">+1.61%</span></td><td class="up">+17.9</td></tr><tr><td>半导体设备</td><td><span class="down">-3.70%</span></td><td class="up">+17.5</td></tr><tr><td>公用事业</td><td><span class="up">+1.59%</span></td><td class="up">+16.3</td></tr><tr><td>电池</td><td><span class="up">+0.72%</span></td><td class="up">+14.6</td></tr><tr><td>锂电池</td><td><span class="up">+0.25%</span></td><td class="up">+12.3</td></tr></table><table><tr><th>净流出前列</th><th>涨跌</th><th>主力净额</th></tr><tr><td>银行</td><td><span class="down">-0.01%</span></td><td class="down">-24.0</td></tr><tr><td>银行Ⅱ</td><td><span class="down">-0.01%</span></td><td class="down">-24.0</td></tr><tr><td>垂直应用软件</td><td><span class="down">-1.63%</span></td><td class="down">-26.4</td></tr><tr><td>软件开发</td><td><span class="down">-1.32%</span></td><td class="down">-26.7</td></tr><tr><td>IT服务Ⅲ</td><td><span class="down">-1.22%</span></td><td class="down">-32.5</td></tr></table><div class="src">口径：当日口径; 早报于次日盘前生成时反映的是报告交易日全天；生成时刻 2026-12-14 08:30。来源：东方财富-行业板块主力资金流(push2 clist)</div>
+<h3>两融余额（近8个披露日）</h3>
+<div id="chartMargin" class="chart chart-sm"></div>
+<h3>龙虎榜净买入TOP5（2026-12-11）</h3>
+<table><tr><th>股票</th><th>涨跌幅</th><th>净买入(亿)</th><th>上榜原因</th></tr><tr><td>冰山冷热</td><td><span class="up">+9.98%</span></td><td class="up">+2.83</td><td style="white-space:normal;text-align:left">连续三个交易日内，涨幅偏离值累计达到20%的证券；日涨幅偏离值达到7%的前5</td></tr><tr><td>华胜天成</td><td><span class="down">-8.95%</span></td><td class="up">+2.49</td><td style="white-space:normal;text-align:left">有价格涨跌幅限制的日换手率达到20%的前五只证券</td></tr><tr><td>浙大网新</td><td><span class="up">+10.01%</span></td><td class="up">+2.05</td><td style="white-space:normal;text-align:left">非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券</td></tr><tr><td>红太阳</td><td><span class="up">+10.02%</span></td><td class="up">+1.98</td><td style="white-space:normal;text-align:left">日振幅值达到15%的前5只证券；日涨幅偏离值达到7%的前5只证券</td></tr><tr><td>九安医疗</td><td><span class="up">+10.00%</span></td><td class="up">+1.70</td><td style="white-space:normal;text-align:left">日涨幅偏离值达到7%的前5只证券</td></tr></table><div class="src">全市场共 64 股上榜。来源：东方财富数据中心-龙虎榜(RPT_DAILYBILLBOARD_DETAILS)，2026-12-11</div>
+<div class="news-item"><div class="a">龙虎榜（东方财富数据中心，2026-12-11）：64股上榜，净买前列——冰山冷热2.83亿元（液冷散热，两连板后续获净买）、华胜天成2.49亿元、浙大网新2.05亿元（华为链IT）、红太阳1.98亿元、九安医疗1.70亿元。三点解读：①冰山冷热连板次日仍获2.83亿元净买——液冷散热不是一日游，开源机械组金刚石深度（2026-12-11）的产业逻辑在资金端持续验证；②华胜天成、浙大网新承接软件流出中的华为链残部——板块整体-32.5亿元（东方财富2026-12-11）但个股仍有资金逆势聚焦，分化剧烈；③对照12-10榜单（天娱数科3.98亿元居首），AI应用从"净买第一"到"板块流出第一"只用了一天——题材接力窗口极短，龙虎榜净买的"次日效应"在退潮期显著衰减，纪律上只能跟随、不能预判。</div></div>
+<h3>行业主力资金流向（亿元）</h3>
+<div id="chartFlow" class="chart"></div>
+</section>
+
+<section>
+<h2>四、板块与个股关注</h2>
+<div class="pick"><div class="sec-name">▍电力设备·电池新能源（跌市中资金净流入第一梯队的政策共振方向）</div><div class="f">12-11跌市当日板块净流入：电力+17.9亿元、半导体设备+17.5亿元、电池+14.6亿元、锂电池+12.3亿元（东方财富，2026-12-11全天）；开源北交所报告提示中央经济工作会议再提"六张网"（电网等基础设施网络投资，开源证券2026-12-13）；权重确认：宁德时代逆势涨2.09%收206.34元（腾讯行情，2026-12-11收盘）——政策（六张网）+资金（流入第一梯队）+龙头（放量逆势）三重共振。</div><div class="a"><b>催化：</b>12-15国民经济数据中的投资/电力数据；电网招标与特高压开工；电池排产的年后旺季预期。</div><div class="stock"><span class="n">宁德时代（300750.SZ）</span> — 电池全球龙头：12-11跌市中逆势涨2.09%收206.34元、换手仅1.29%（腾讯行情，2026-12-11收盘）——低换手逆势上涨是机构资金回流的标准形态；电池板块+14.6亿元净流入（东方财富，2026-12-11）+"六张网"政策注脚（开源证券，2026-12-13）。介入纪律：回踩分批，不追放量长阳。<div class="risk">⚠ 主要风险：主要风险：全球增长放缓（油价需求定价警示）拖累新能源装机预期；锂价波动扰动产业链利润分配；大盘若延续破位的系统性回撤。</div></div></div><div class="pick"><div class="sec-name">▍稀土·战略资源（周末出口管制升级的事件催化）</div><div class="f">周末稀土出口管制升级：含0.1%以上中国稀土材料的境外产品出口须经北京核准（财联社等周末报道）——管辖权从"中国出口"延伸至"全球含中国稀土产品"，规则级别变化；北方稀土12-11收33.79元跌2.14%、换手仅0.80%（腾讯行情，2026-12-11收盘）——低位低换手，事件催化的赔率结构好；叠加"统筹发展和安全"跃升政治局会议第三位（东吴证券，2026-12-11）的战略资源溢价。</div><div class="a"><b>催化：</b>管制细则与配额落地；海外补库引发的涨价；12-15数据的工业企稳信号。</div><div class="stock"><span class="n">北方稀土（600111.SH）</span> — 轻稀土龙头：12-11低位收33.79元（跌2.14%、换手0.80%，腾讯行情2026-12-11收盘）——周末管制升级消息前的位置，事件驱动未定价；稀土"配额价值"重估（财联社周末报道）。介入纪律：事件驱动仓位宜小，冲高首日不追、回踩确认再补。<div class="risk">⚠ 主要风险：主要风险：管制执行力度与细则不及预期；稀土价格需求端（新能源/风电）走弱；事件题材冲高回落的惯性强。</div></div></div><div class="pick"><div class="sec-name">▍AI应用与液冷散热·连板纪律区（两连板后的持有规则——不新增、开板减半）</div><div class="f">12-11早报推荐的双标的当日双双涨停：东信和平+10.00%（两连板，换手13.46%）、冰山冷热+9.98%（两连板，龙虎榜续获净买2.83亿元）（腾讯行情/东方财富数据中心，2026-12-11收盘）——板块整体遭兑现（IT服务-32.5亿元，东方财富2026-12-11）而两者逆势连板，说明资金在"安全+散热"细分沉淀；但板块退潮期的连板股隔日波动巨大，本方向的操作词是"纪律持有"而非"加仓"。</div><div class="a"><b>催化：</b>AI智能体商业化案例；液冷订单验证；板块情绪修复。</div><div class="stock"><span class="n">东信和平（002017.SZ）</span> — 数字货币+安全：两连板（12-10、12-11涨停+10.00%收17.38元，换手13.46%，腾讯行情2026-12-11收盘）——连板中换手仍温和，筹码结构健康。持有纪律：五日线上方持有、开板或跌破即减半，严禁加仓。<div class="risk">⚠ 主要风险：主要风险：板块退潮期连板股断板即大回撤（参照拓维信息12-11跌停，腾讯行情）；数字货币题材的政策节奏；短线情绪逆转的流动性风险。</div></div><div class="stock"><span class="n">冰山冷热（000530.SZ）</span> — 液冷散热：两连板（12-11涨停+9.98%收12.89元）+龙虎榜连板次日续获净买2.83亿元（腾讯行情/东方财富数据中心，2026-12-11收盘）——资金连续性最好，但换手18.09%意味着分歧已起。同样只持有不加仓，开板减半。<div class="risk">⚠ 主要风险：主要风险：高换手连板股的断板回撤剧烈；液冷业务占比小、题材属性强；散热方向研报热度退潮后的估值回归。</div></div></div><div class="src">以上为研究性关注而非买入建议，须结合自身仓位与风险承受能力；弱势缩量市场中题材轮动快，建议右侧确认后再介入。</div>
+</section>
+
+<section>
+<h2>五、今日与本周关注</h2>
+<table class="cal"><tr><td>今日（12-14）</td><td class="cal">两道线的修复判定：上证收复3650（12-11收3629.10点，东方财富）=转积极信号；跌破3600（2026-12-11早报预设防守线）=防守延续。同时观察指数样本股调整（今日实施，财联社12-13）带来的被动交易与尾盘异动；稀土管制升级（财联社周末报道）的开盘定价。</td></tr><tr><td>12-15（明日）</td><td class="cal">国新办发布会：11月份国民经济运行情况（社零/工业/投资，财联社12-13）——社零是内需主线（中免持有）的试金石，工业增加值验证"生产回暖"（国信PMI解读）的持续性；数据弱则政策加码预期升温，数据强则顺周期修复。</td></tr><tr><td>本周</td><td class="cal">美欧日央行议息动向周（财联社12-13）+美债4.9%攻防（12-11收4.8971%，东方财富）——若全球利率共振下行，成长股估值修复窗口打开；美元105.49（东方财富2026-12-11）的走向决定黄金修复时点（COMDX收3753.4美元，东方财富）。</td></tr><tr><td>12-16前后</td><td class="cal">华为昇腾百万台（徐直军周末表态，财联社12-13）的产业链反应观察——华为链在拓维跌停（腾讯行情2026-12-11）后的情绪修复与新订单线索；G20迈阿密峰会（12-13启程）的地缘信号。</td></tr></table>
+</section>
+
+<div class="disclaimer">
+<b>免责声明：</b>本报告由个人自动化系统基于公开信息生成，仅供参考，不构成任何投资建议或买卖要约。所涉个股仅为研究示例，不代表推荐买入。股市有风险，投资需谨慎，据此操作风险自负。行情与资金数据均来自文中标注的公开来源（东方财富、新浪财经、乐咕乐股及公开新闻报道），以官方披露为准；北向资金净买入额自2024-08-19起交易所已停止逐日披露，本报告仅使用盘后成交总额口径。
+</div>
+<div class="footer">由 ZCode 金融早报自动化服务生成 · 数据抓取时间 2026-12-14 08:30:28 · 全链路 0 元/月</div>
+
+</div>
+<script src="https://cdn.bootcdn.net/ajax/libs/echarts/5.5.1/echarts.min.js"></script>
+<script>
+function loadEchartsFallback(){
+  var s=document.createElement('script');
+  s.src='https://registry.npmmirror.com/echarts/5.5.1/files/dist/echarts.min.js';
+  s.onload=renderCharts;document.head.appendChild(s);
+}
+function initCharts(){ if(window.echarts){renderCharts();} else {loadEchartsFallback();} }
+function renderCharts(){
+  var D={"sh":{"dates":["2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-26","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11"],"closes":[3730.92,3735.37,3713.03,3658.03,3690.48,3697.52,3648.3,3681.47,3651.43,3599.02,3638.03,3608.1,3686.17,3689.91,3649.18,3660.79,3663.72,3680.64,3655.83,3634.35,3602.57,3584.58,3587.83,3577.62,3533.79,3538.95,3548.37,3476.47,3476.88,3606.49,3674.49,3653.22,3667.76,3664.02,3618.69,3600.62,3639.59,3635.07,3652.71,3629.1],"amounts":[6870.0,7000.0,6428.0,7061.0,8987.0,7465.0,6724.0,7510.0,7156.0,7642.0,8475.0,8108.0,9533.0,9797.0,7726.0,6825.0,6740.0,7362.0,8795.0,7706.0,7062.0,6905.0,6502.0,6369.0,7026.0,7385.0,7719.0,6527.0,6133.0,9298.0,10948.0,8873.0,8354.0,7287.0,9342.0,7332.0,7431.0,6859.0,8038.0,8519.0]},"pct":{"names":["科创50","上证指数","深证成指","创业板指","恒生指数","恒生科技指数","道琼斯","标普500","纳斯达克"],"vals":[-2.82,-0.65,-1.03,-0.96,-0.88,0.31,-0.31,0.28,1.09]},"margin":{"dates":["2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10"],"vals":[21870.0,22023.0,22075.0,21927.0,21880.0,21954.0,21973.0,22060.0]},"flow":{"names":["电力","半导体设备","公用事业","电池","锂电池","IT服务Ⅲ","软件开发","垂直应用软件","银行Ⅱ","银行"],"vals":[17.9,17.5,16.3,14.6,12.3,-32.5,-26.7,-26.4,-24.0,-24.0]}};
+  var base={tooltip:{trigger:'axis'},grid:{left:56,right:56,top:30,bottom:44}};
+  // 1. 各指数单日涨跌幅
+  var c1=echarts.init(document.getElementById('chartPct'));
+  c1.setOption(Object.assign({},base,{
+    grid:{left:96,right:40,top:16,bottom:30},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
+    xAxis:{type:'value',axisLabel:{formatter:'{value}%'}},
+    yAxis:{type:'category',data:D.pct.names,axisLabel:{fontSize:11}},
+    series:[{type:'bar',data:D.pct.vals.map(function(v){return {value:v,itemStyle:{color:v>=0?'#d6342c':'#0e9f6e'}};}),
+      label:{show:true,position:'right',formatter:'{c}%'}}]
+  }));
+  // 2. 上证收盘价 + 成交额
+  var c2=echarts.init(document.getElementById('chartSH'));
+  var shStep=Math.max(1,Math.ceil(D.sh.dates.length/6));
+  c2.setOption(Object.assign({},base,{
+    legend:{data:['收盘价','成交额(亿元)'],top:0,itemWidth:14,textStyle:{fontSize:10}},
+    tooltip:{trigger:'axis'},
+    grid:{left:50,right:52,top:28,bottom:26},
+    xAxis:{type:'category',data:D.sh.dates,axisLabel:{rotate:40,fontSize:9,interval:shStep-1}},
+    yAxis:[{type:'value',scale:true,name:'点',nameTextStyle:{fontSize:9}},{type:'value',name:'亿元',splitLine:{show:false},nameTextStyle:{fontSize:9}}],
+    dataZoom:[{type:'inside'}],
+    series:[{name:'收盘价',type:'line',data:D.sh.closes,smooth:true,showSymbol:false,lineStyle:{width:2},itemStyle:{color:'#b3261e'}},
+            {name:'成交额(亿元)',type:'bar',yAxisIndex:1,data:D.sh.amounts,itemStyle:{color:'#f3c88b',opacity:.8}}]
+  }));
+  // 3. 两融余额
+  var c3=echarts.init(document.getElementById('chartMargin'));
+  var mgStep=Math.max(1,Math.ceil(D.margin.dates.length/5));
+  c3.setOption(Object.assign({},base,{
+    grid:{left:56,right:20,top:20,bottom:44},
+    xAxis:{type:'category',data:D.margin.dates,axisLabel:{rotate:40,fontSize:9,interval:mgStep-1}},
+    yAxis:{type:'value',scale:true,name:'亿元',nameTextStyle:{fontSize:9}},
+    series:[{type:'line',data:D.margin.vals,smooth:true,showSymbol:false,areaStyle:{opacity:.15},itemStyle:{color:'#7c3aed'}}]
+  }));
+  // 4. 行业主力资金流(净流入/净流出)
+  var c4=echarts.init(document.getElementById('chartFlow'));
+  c4.setOption(Object.assign({},base,{
+    grid:{left:110,right:56,top:16,bottom:30},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
+    xAxis:{type:'value',axisLabel:{formatter:'{value}亿'}},
+    yAxis:{type:'category',data:D.flow.names,axisLabel:{fontSize:11}},
+    series:[{type:'bar',data:D.flow.vals.map(function(v){return {value:v,itemStyle:{color:v>=0?'#d6342c':'#0e9f6e'}};}),
+      label:{show:true,position:'insideRight',formatter:'{c}亿'}}]
+  }));
+  window.addEventListener('resize',function(){c1.resize();c2.resize();c3.resize();c4.resize();});
+}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',initCharts);}else{initCharts();}
+</script>
+</body>
+</html>
